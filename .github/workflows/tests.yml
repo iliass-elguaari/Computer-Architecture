@@ -13,7 +13,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install GHDL (VHDL simulator)
-        run: sudo apt-get update && sudo apt-get install -y ghdl
-      - name: Run the Python tests and every VHDL testbench
+      - name: Run every topic's tests
         run: ./run-tests.sh

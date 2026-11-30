@@ -60,6 +60,6 @@ other ones I did:
 ![T from SR](pages/t-from-sr.jpg)
 
 ## code
-- [flip_flops.vhd](flip_flops.vhd): SR, JK, D and T in VHDL
-- [conversions.vhd](conversions.vhd): D from JK, D from SR, T from SR, wired with the equations above
-- [tb_flip_flops.vhd](tb_flip_flops.vhd): testbench that runs each one through its table and fails if any Q+ is wrong
+- [flip_flops.py](flip_flops.py): SR, JK, D and T as small Python classes. `clock(...)` is one clock edge
+- the same file builds D from JK, D from SR and T from SR with the equations above
+- [test_flip_flops.py](test_flip_flops.py): checks every row of each table, checks the converted ones act like the real thing, and rebuilds the excitation tables to make sure mine are right

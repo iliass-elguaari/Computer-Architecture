@@ -1,6 +1,6 @@
 # Computer Architecture
 
-My notes on computer architecture and digital design, from number systems and flip-flops up to how a basic computer runs its instructions. Each topic has its own folder with my notes, pictures of my handwritten pages, and code that actually runs (VHDL for the hardware parts, Python for the math).
+My notes on computer architecture and digital design, from number systems and flip-flops up to how a basic computer runs its instructions. Each topic has its own folder with my notes, pictures of my handwritten pages, and small Python code that simulates it, with tests.
 
 ## Concepts learned
 - Number systems ([notes](number-systems/Notes.md))
@@ -19,10 +19,10 @@ My notes on computer architecture and digital design, from number systems and fl
 - The basic computer: instruction format, fetch/decode/execute, interrupts
 
 ## Running the tests
-Needs Python 3 and [GHDL](https://github.com/ghdl/ghdl).
+Needs Python 3.
 
 ```bash
 ./run-tests.sh
 ```
 
-It runs the Python tests and every VHDL testbench (`tb_*.vhd`). The same thing runs on GitHub Actions on every push.
+It runs the tests in every topic folder. The same thing runs on GitHub Actions on every push.
