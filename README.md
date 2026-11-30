@@ -4,18 +4,22 @@ My notes on computer architecture and digital design, from number systems and fl
 
 ## Concepts learned
 - Number systems: decimal, binary, hex, octal, 2's complement, overflow ([notes](number-systems/Notes.md))
+- Logic gates, half and full adders, the parallel adder ([notes](logic-gates-and-adders/Notes.md))
+- K-maps, SOP and POS ([notes](k-maps/Notes.md))
+- Decoders and encoders ([notes](decoders-and-encoders/Notes.md))
+- Multiplexers and demultiplexers ([notes](multiplexers/Notes.md))
+- Latches and timing diagrams ([notes](latches-and-timing/Notes.md))
 - Flip-flops: SR, JK, D, T, excitation tables, converting one into another ([notes](flip-flops/Notes.md))
-- Logic gates, adders, K-maps (SOP / POS), decoders, encoders, multiplexers
-- Latches and timing diagrams
-- Registers with muxes (load, shift, clear, count) and shift registers
-- Counters (mod-N, up/down, with D, T and JK flip-flops)
-- State machines (state tables, state diagrams, design procedure)
-- Arithmetic circuits (full adders + muxes)
-- RAM and memory sizing (address lines, data lines, decoders)
-- Register transfer language and the common bus
-- The basic computer: instruction format, fetch / decode / execute, interrupts
+- Registers with muxes (load, shift, clear, count) and shift registers ([notes](registers/Notes.md))
+- Counters (mod-N, up/down, with D, T and JK flip-flops) ([notes](counters/Notes.md))
+- State machines (state tables, state diagrams, design procedure) ([notes](state-machines/Notes.md))
+- Arithmetic circuits (full adders + muxes) ([notes](arithmetic-circuit/Notes.md))
+- RAM and memory sizing (address lines, data lines, decoders) ([notes](memory/Notes.md))
+- Register transfer language, the common bus and addressing modes ([notes](rtl-and-bus/Notes.md))
+- The basic computer: instruction format, registers, fetch / decode / execute ([notes](basic-computer/Notes.md))
+- Input / output and interrupts ([notes](io-and-interrupts/Notes.md))
 
-Each topic is getting its own folder with my notes, my pages and a Python simulation. The ones without a link yet are on their way.
+Every folder has my notes and pictures of the pages that matter. The Python simulations and tests are being added topic by topic (number systems and flip-flops have them already).
 
 ## Running the tests
 Needs Python 3.
