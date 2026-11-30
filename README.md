@@ -1,6 +1,6 @@
 # Computer Architecture
 
-My notes on computer architecture and digital design, from number systems and flip-flops up to how a basic computer runs its instructions. Each topic has its own folder with my notes, pictures of my handwritten pages, and small Python code that simulates it, with tests.
+My notes on computer architecture and digital design, from number systems and flip-flops up to how a basic computer runs its instructions. Each topic has its own folder with my notes and pictures of my handwritten pages.
 
 ## Concepts learned
 - Number systems: decimal, binary, hex, octal, 2's complement, overflow ([notes](number-systems/Notes.md))
@@ -19,10 +19,10 @@ My notes on computer architecture and digital design, from number systems and fl
 - The basic computer: instruction format, registers, fetch / decode / execute ([notes](basic-computer/Notes.md))
 - Input / output and interrupts ([notes](io-and-interrupts/Notes.md))
 
-Every folder has my notes and pictures of the pages that matter. The Python simulations and tests are being added topic by topic (number systems and flip-flops have them already).
+Number systems and flip-flops also have a small Python simulation with tests.
 
 ## Running the tests
-Needs Python 3.
+For the topics with code. Needs Python 3.
 
 ```bash
 ./run-tests.sh
