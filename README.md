@@ -3,20 +3,19 @@
 My notes on computer architecture and digital design, from number systems and flip-flops up to how a basic computer runs its instructions. Each topic has its own folder with my notes, pictures of my handwritten pages, and small Python code that simulates it, with tests.
 
 ## Concepts learned
-- Number systems ([notes](number-systems/Notes.md))
-  - decimal, binary, hex and octal, with fractions
-  - 2's complement and spotting overflow
-- Flip-flops ([notes](flip-flops/Notes.md))
-  - SR, JK, D and T, characteristic and excitation tables
-  - building one flip-flop out of another (D from JK, D from SR, T from SR)
-
-## To be added
-- Registers with muxes (load, shift, clear, count)
-- Counters (mod-N, up/down, with D and T flip-flops)
-- Arithmetic circuits (adders + muxes)
+- Number systems: decimal, binary, hex, octal, 2's complement, overflow ([notes](number-systems/Notes.md))
+- Flip-flops: SR, JK, D, T, excitation tables, converting one into another ([notes](flip-flops/Notes.md))
+- Logic gates, adders, K-maps (SOP / POS), decoders, encoders, multiplexers
+- Latches and timing diagrams
+- Registers with muxes (load, shift, clear, count) and shift registers
+- Counters (mod-N, up/down, with D, T and JK flip-flops)
+- State machines (state tables, state diagrams, design procedure)
+- Arithmetic circuits (full adders + muxes)
 - RAM and memory sizing (address lines, data lines, decoders)
 - Register transfer language and the common bus
-- The basic computer: instruction format, fetch/decode/execute, interrupts
+- The basic computer: instruction format, fetch / decode / execute, interrupts
+
+Each topic is getting its own folder with my notes, my pages and a Python simulation. The ones without a link yet are on their way.
 
 ## Running the tests
 Needs Python 3.
