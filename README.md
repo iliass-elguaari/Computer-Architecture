@@ -17,6 +17,7 @@ My notes on computer architecture and digital design, from number systems and fl
 - RAM and memory sizing (address lines, data lines, decoders) ([notes](memory/Notes.md))
 - Register transfer language, the common bus and addressing modes ([notes](rtl-and-bus/Notes.md))
 - The basic computer: instruction format, registers, fetch / decode / execute ([notes](basic-computer/Notes.md))
+- Basic computer programs: tracing loops with ISZ and subroutines with BSA ([notes](basic-computer-programs/Notes.md))
 - Input / output and interrupts ([notes](io-and-interrupts/Notes.md))
 
 Number systems and flip-flops also have a small Python simulation with tests.
