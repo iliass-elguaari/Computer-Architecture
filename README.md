@@ -2,6 +2,10 @@
 
 My notes on computer architecture and digital design, from number systems and flip-flops up to how a basic computer runs its instructions. Each topic has its own folder with my notes and pictures of my handwritten pages.
 
+**Handwritten by me.** I take all my notes by hand in GoodNotes. Every photo in this repo is a page from my own notebook. Most topics end with a "my handwritten pages" section showing the pages they were typed up from. Here's one of my pages (a K-map, essential prime implicants and the NAND circuit, [notes](k-maps/Notes.md)):
+
+<img src="k-maps/pages/kmap-epi-nand.jpg" alt="One of my handwritten pages: a K-map, essential prime implicants and the NAND circuit" width="420">
+
 ## Concepts learned
 - Number systems: decimal, binary, hex, octal, 2's complement, overflow ([notes](number-systems/Notes.md))
 - Logic gates, half and full adders, the parallel adder ([notes](logic-gates-and-adders/Notes.md))

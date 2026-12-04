@@ -23,7 +23,7 @@
 ## tip
 - state reduction: two states are the same if they give the same output **and** go to the same next states for every input
 
-## pages
+## my handwritten pages
 ![state diagrams](pages/state-diagrams.jpg)
 ![Mealy and the 9 steps](pages/mealy-design-steps.jpg)
 ![design example](pages/design-example.jpg)

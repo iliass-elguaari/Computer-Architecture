@@ -26,7 +26,7 @@
 - synchronous: every flip-flop gets the same clock, all change together
 - asynchronous (ripple): each flip-flop is clocked by the one before it, slower and glitchy
 
-## pages
+## my handwritten pages
 ![mod-6 counter](pages/mod-6-counter.jpg)
 ![up/down counter](pages/up-down-counter.jpg)
 ![4-bit counter with T flip-flops](pages/t-flip-flop-counter.jpg)

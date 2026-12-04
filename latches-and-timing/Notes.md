@@ -25,6 +25,6 @@
 
 ex: positive edge D flip-flop, D at each edge = 0 1 0 1 -> Q = 0 1 0 1 (each change happens right at the edge)
 
-## pages
+## my handwritten pages
 ![latches](pages/latches.jpg)
 ![timing diagrams](pages/timing-diagrams.jpg)

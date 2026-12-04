@@ -33,7 +33,7 @@
 ## magnitude comparator (1 bit)
 - A > B = AB', A < B = A'B, A = B = (A xor B)'
 
-## pages
+## my handwritten pages
 ![decoders, encoders, comparator](pages/decoders-encoders.jpg)
 ![enable and active low](pages/enable-active-low.jpg)
 ![decoder implementation](pages/decoder-implementation.jpg)

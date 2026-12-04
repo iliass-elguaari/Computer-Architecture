@@ -25,6 +25,6 @@ S2 S1 S0 | Y     | result
 - two positives give a negative, or two negatives give a positive -> overflow
 - with signed numbers: V = carry into the last bit xor carry out of it
 
-## pages
+## my handwritten pages
 ![arithmetic circuit and overflow](pages/arithmetic-circuit.jpg)
 ![function table and the circuit](pages/function-table.jpg)

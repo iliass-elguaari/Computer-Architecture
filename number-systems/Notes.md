@@ -55,7 +55,7 @@ ex (6 bits): A = -19 = 101101, B = 27 = 011011
 - A + B = 001000 = 8, fine
 - A - B = 101101 + 100101 = 010010 -> came out positive from two negatives -> **overflow** (-46 doesn't fit)
 
-## pages
+## my handwritten pages
 ![45.625 conversions](pages/conversions-45.625.jpg)
 ![43.25 conversions](pages/conversions-43.25.jpg)
 ![6-bit 2's complement](pages/twos-complement-6-bit.jpg)

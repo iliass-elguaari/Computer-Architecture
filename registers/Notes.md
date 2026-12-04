@@ -26,7 +26,7 @@ S1 S0 | operation
 - PIPO: parallel in, parallel out = storage register, loads all bits in 1 clock pulse
 - **universal shift register**: does all of it (hold, shift left, shift right, parallel load) with a 4:1 mux per bit
 
-## pages
+## my handwritten pages
 ![3-bit multi-function register](pages/multi-function-register.jpg)
 ![register with D flip-flops and muxes](pages/register-d-flip-flops.jpg)
 ![PIPO and universal shift register](pages/universal-shift-register.jpg)

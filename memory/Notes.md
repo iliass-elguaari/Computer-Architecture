@@ -17,7 +17,7 @@
 - write: put the address on the address lines, the data on the data lines, R/W = write, memory stores it on the clock
 - read: put the address, R/W = read, the word comes out on the data lines
 
-## pages
+## my handwritten pages
 ![RAM sizing](pages/ram-sizing.jpg)
 ![decoder picking the row](pages/memory-decoder.jpg)
 ![practice questions](pages/memory-exercises.jpg)

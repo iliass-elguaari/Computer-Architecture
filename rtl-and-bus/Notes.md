@@ -29,7 +29,7 @@ S2 S1 S0 | on the bus
 - direct: the instruction gives the address of the operand
 - indirect: the instruction gives an address that holds the address of the operand
 
-## pages
+## my handwritten pages
 ![RTL](pages/rtl.jpg)
 ![common bus and addressing modes](pages/common-bus-addressing-modes.jpg)
 ![registers and common bus recap](pages/recap.jpg)

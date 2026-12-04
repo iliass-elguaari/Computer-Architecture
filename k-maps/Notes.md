@@ -30,6 +30,6 @@ F(A,B,C,D) = Σm(1,3,5,12) + d(2,7,8,11,14,15)
 - take the SOP, double-invert it: F = ((A'D)' (AC'D')')'
 - every AND-OR becomes NAND-NAND
 
-## pages
+## my handwritten pages
 ![K-map, EPI and NAND](pages/kmap-epi-nand.jpg)
 ![SOP and POS](pages/sop-pos.jpg)

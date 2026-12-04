@@ -32,7 +32,7 @@ RT2: PC <- PC + 1, IEN <- 0, R <- 0, SC <- 0
 ```
 - so it jumps to mailbox 1 (where the service routine starts) and interrupts are off until it's done
 
-## pages
+## my handwritten pages
 ![FGI and FGO](pages/input-output-flags.jpg)
 ![I/O instructions and polling](pages/io-instructions.jpg)
 ![interrupt cycle](pages/interrupt-cycle.jpg)

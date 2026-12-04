@@ -27,7 +27,7 @@ S1 S0 | Y
 - for each row figure out which inputs would give the right F, use X when either works, then K-map S1 and S0
 - got **S1 = b', S0 = c'**
 
-## pages
+## my handwritten pages
 ![mux](pages/mux.jpg)
 ![demux](pages/demux.jpg)
 ![function with a mux](pages/function-with-mux.jpg)

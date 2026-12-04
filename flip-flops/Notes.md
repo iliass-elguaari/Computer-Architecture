@@ -54,7 +54,7 @@ other ones I did:
 - D out of SR -> **S = D, R = D'**
 - T out of SR -> **S = Q'T, R = QT** (Q has to go back into the inputs)
 
-## pages
+## my handwritten pages
 ![steps + JK to D](pages/converting-jk-to-d.jpg)
 ![D from SR](pages/d-from-sr.jpg)
 ![T from SR](pages/t-from-sr.jpg)

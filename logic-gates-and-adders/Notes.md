@@ -34,7 +34,7 @@ A B Cin | Cout S
 - negative + negative = positive -> overflow
 - in the circuit: **V = C3 xor C4** (carry into the sign bit vs carry out of it)
 
-## pages
+## my handwritten pages
 ![adders](pages/adders.jpg)
 ![subtractor and overflow](pages/subtractor-overflow.jpg)
 ![parallel adder](pages/parallel-adder.jpg)

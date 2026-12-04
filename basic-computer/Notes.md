@@ -52,7 +52,7 @@ T5: AC <- DR, SC <- 0
 ```
 - SC = sequence counter, it's what gives T0, T1, T2 ... and SC <- 0 starts the next instruction
 
-## pages
+## my handwritten pages
 ![instruction list](pages/instruction-list.jpg)
 ![memory as mailboxes and the instruction format](pages/memory-mailboxes.jpg)
 ![the 8 registers](pages/registers.jpg)
